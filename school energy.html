@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Conservation for a Sustainable Future</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1500&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.4);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#4CAF50;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#4CAF50;
+}
+
+.hero{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#2e7d32;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2e7d32;
+    font-size:36px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.about{
+    background:#f5f5f5;
+}
+
+.stats{
+    background:#2e7d32;
+    color:white;
+}
+
+.stat-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+    gap:20px;
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+.contact{
+    background:#f5f5f5;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#2e7d32;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#1e1e1e;
+    color:white;
+}
+
+.toggle{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    font-size:20px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">🌍 Energy Conservation</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#energy">Energy Sources</a></li>
+<li><a href="#ways">Solutions</a></li>
+<li><a href="#global">Global Impact</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Save Energy Today, Secure Tomorrow</h1>
+<p>Creating a sustainable world through energy conservation and environmental responsibility.</p>
+
+<a href="#about" class="btn">Learn More</a>
+<a href="#contact" class="btn">Join Us</a>
+</div>
+</div>
+</header>
+
+<section id="about" class="about">
+<h2 class="section-title">About Energy Conservation</h2>
+
+<p style="text-align:center; max-width:900px; margin:auto;">
+Energy conservation means reducing unnecessary energy use while maintaining comfort and productivity.
+By conserving energy, we protect natural resources, reduce pollution, and help fight climate change.
+</p>
+</section>
+
+<section id="energy">
+<h2 class="section-title">Sources of Energy</h2>
+
+<div class="cards">
+<div class="card">
+<h3>☀ Solar Energy</h3>
+<p>Energy produced from sunlight using solar panels.</p>
+</div>
+
+<div class="card">
+<h3>💨 Wind Energy</h3>
+<p>Electricity generated through wind turbines.</p>
+</div>
+
+<div class="card">
+<h3>💧 Hydropower</h3>
+<p>Energy generated from moving water.</p>
+</div>
+
+<div class="card">
+<h3>⛽ Fossil Fuels</h3>
+<p>Coal, oil, and gas are non-renewable energy sources.</p>
+</div>
+</div>
+</section>
+
+<section id="ways">
+<h2 class="section-title">Ways to Conserve Energy</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏠 At Home</h3>
+<ul>
+<li>Switch off unused lights</li>
+<li>Use LED bulbs</li>
+<li>Unplug electronics</li>
+<li>Use efficient appliances</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🏫 At School</h3>
+<ul>
+<li>Use natural lighting</li>
+<li>Turn off computers</li>
+<li>Save paper</li>
+<li>Promote eco-clubs</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌳 In Communities</h3>
+<ul>
+<li>Plant trees</li>
+<li>Use public transport</li>
+<li>Promote recycling</li>
+<li>Support clean energy</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="global" class="stats">
+<h2 class="section-title" style="color:white;">Global Impact</h2>
+
+<div class="stat-grid">
+
+<div class="stat">
+<h2>🌍</h2>
+<p>Reduced Pollution</p>
+</div>
+
+<div class="stat">
+<h2>⚡</h2>
+<p>Lower Energy Waste</p>
+</div>
+
+<div class="stat">
+<h2>🌱</h2>
+<p>Healthier Environment</p>
+</div>
+
+<div class="stat">
+<h2>♻</h2>
+<p>Sustainable Future</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">How to Reach Everyone in the World</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📚 Education</h3>
+<p>Teach energy conservation in schools and universities worldwide.</p>
+</div>
+
+<div class="card">
+<h3>📱 Technology</h3>
+<p>Use social media, websites, and mobile apps to spread awareness.</p>
+</div>
+
+<div class="card">
+<h3>🤝 Community Programs</h3>
+<p>Organize workshops and local conservation campaigns.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Global Partnerships</h3>
+<p>Countries can work together to promote renewable energy and sustainability.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+<p id="message" style="text-align:center; margin-top:20px;"></p>
+</section>
+
+<footer>
+<p>© 2026 Energy Conservation Awareness Project</p>
+<p>Together We Can Save Energy and Protect Our Planet 🌎</p>
+</footer>
+
+<button class="toggle" onclick="toggleDarkMode()">🌙</button>
+
+<script>
+
+function submitForm(event){
+    event.preventDefault();
+    document.getElementById("message").innerHTML =
+    "✅ Thank you! Your message has been received.";
+}
+
+function toggleDarkMode(){
+    document.body.classList.toggle("dark-mode");
+}
+
+</script>
+
+</body>
+</html>
